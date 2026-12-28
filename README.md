@@ -63,7 +63,9 @@ Vercel(Hobby)에 FastAPI 앱으로 올렸다. `app.py` 의 `app` 을 Vercel 이 
 
 이 저장소는 커밋 작성자 메일(GitHub noreply)이 Vercel 계정과 이어지지 않아 3번이 막혀(`TEAM_ACCESS_REQUIRED`), 커밋한 파일만 꺼낸 사본(`git archive HEAD`)을 같은 프로젝트에 배포했다(제작 검증 기록 막힌 지점 2).
 
-GitHub 저장소를 Vercel 에 연결해 `main` 에 올릴 때마다 배포되게 하는 것은 아직 못 했다. Vercel 계정의 GitHub 연결이 무효라 계정 본인 확인을 다시 해야 한다(제작 검증 기록 막힌 지점 1). 연결이 되면 대시보드 Settings → Git 에서 이 저장소를 고른다.
+GitHub 저장소를 Vercel 프로젝트에 연결해 두어 `main` 에 push 하면 Vercel 이 자동으로 배포한다. 연결은 2026-12-28 에 `npx vercel@latest git connect` 로 했고, 제작 검증 기록의 막힌 지점 1 은 연결하기 전의 기록이다.
+
+조직 저장소일 때는 연결하지 못해 저장소를 개인 계정으로 옮겼다. 조직에 설치한 Vercel GitHub 앱의 저장소 범위는 조직 소유자만 바꿀 수 있다. 처음부터 자기 계정에 저장소를 만들면 옮길 필요가 없다.
 
 ## 내 컴퓨터에서 실행
 
